@@ -1,6 +1,9 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f3f3f3;
+    background-image: url(01-33-34-857_512.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
   }
   
   .contenedor {
